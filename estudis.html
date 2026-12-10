@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carnet Jove Andorra | El teu futur</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="#" class="logo">
+        <img src="CJA-Logos-250.png" alt="Carnet Jove Andorra" />
+      </a>
+
+      <nav class="nav">
+        <a href="#inici">Inici</a>
+        <a href="#experiencies">Experiències</a>
+        <a href="treball.html">Talent Jove</a>
+        <a href="estudis.html">Estudis</a>
+      </nav>
+
+      <button class="header-chat" onclick="openChatWindow()">
+        Parla amb nosaltres
+      </button>
+    </header>
+    <section class="studies-menu">
+      <div class="studies-grid">
+        <details class="study-card">
+          <summary>
+            <span class="study-number">01</span>
+            <span class="study-icon">▤</span>
+            <span class="study-heading">
+              <strong>Universitats i estudis</strong>
+              <small>Graus, formació i itineraris acadèmics</small>
+            </span>
+            <span class="study-arrow">↗</span>
+          </summary>
+          <div class="study-options">
+            <a href="#">Universitats d'Andorra</a>
+            <a href="#">Universitats a l'estranger</a>
+            <a href="#">Estudis universitaris</a>
+            <a href="#">Formació professional</a>
+            <a href="#">Graus i màsters</a>
+          </div>
+        </details>
+
+        <details class="study-card">
+          <summary>
+            <span class="study-number">02</span>
+            <span class="study-icon">⌂</span>
+            <span class="study-heading">
+              <strong>Residències i allotjament</strong>
+              <small>Troba on viure mentre estudies</small>
+            </span>
+            <span class="study-arrow">↗</span>
+          </summary>
+          <div class="study-options">
+            <a href="#">Residències universitàries</a>
+            <a href="#">Col·legis majors</a>
+            <a href="#">Lloguer d'habitacions</a>
+            <a href="#">Compartir pis</a>
+            <a href="#">Consells d'allotjament</a>
+          </div>
+        </details>
+
+        <details class="study-card">
+          <summary>
+            <span class="study-number">03</span>
+            <span class="study-icon">€</span>
+            <span class="study-heading">
+              <strong>Beques i ajudes</strong>
+              <small>Suport econòmic per estudiar</small>
+            </span>
+            <span class="study-arrow">↗</span>
+          </summary>
+          <div class="study-options">
+            <a href="#">Beques per estudiar a Andorra</a>
+            <a href="#">Beques a l'estranger</a>
+            <a href="#">Ajuts econòmics</a>
+            <a href="#">Requisits i documentació</a>
+            <a href="#">Terminis de sol·licitud</a>
+          </div>
+        </details>
+
+        <details class="study-card">
+          <summary>
+            <span class="study-number">04</span>
+            <span class="study-icon">↗</span>
+            <span class="study-heading">
+              <strong>Transport i mobilitat</strong>
+              <small>Desplaça't amb més facilitat</small>
+            </span>
+            <span class="study-arrow">↗</span>
+          </summary>
+          <div class="study-options">
+            <a href="#">Transport públic</a>
+            <a href="#">Descomptes per a estudiants</a>
+            <a href="#">Mobilitat internacional</a>
+            <a href="#">Targetes de transport</a>
+            <a href="#">Consells per desplaçar-se</a>
+          </div>
+        </details>
+
+        <details class="study-card">
+          <summary>
+            <span class="study-number">05</span>
+            <span class="study-icon">◎</span>
+            <span class="study-heading">
+              <strong>Intercanvis internacionals</strong>
+              <small>Estudia i descobreix el món</small>
+            </span>
+            <span class="study-arrow">↗</span>
+          </summary>
+          <div class="study-options">
+            <a href="#">Programa Erasmus+</a>
+            <a href="#">Intercanvis universitaris</a>
+            <a href="#">Estudiar a l'estranger</a>
+            <a href="#">Cursos d'idiomes</a>
+            <a href="#">Experiències internacionals</a>
+          </div>
+        </details>
+
+        <details class="study-card">
+          <summary>
+            <span class="study-number">06</span>
+            <span class="study-icon">♧</span>
+            <span class="study-heading">
+              <strong>Comunitat d'estudiants</strong>
+              <small>Connecta amb altres estudiants</small>
+            </span>
+            <span class="study-arrow">↗</span>
+          </summary>
+          <div class="study-options">
+            <a href="#">Associacions d'estudiants</a>
+            <a href="#">Activitats universitàries</a>
+            <a href="#">Esdeveniments i trobades</a>
+            <a href="#">Grups d'estudi</a>
+            <a href="#">Experiències d'estudiants</a>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <button
+      class="chat-launcher"
+      id="chat-launcher"
+      aria-label="Obrir xat"
+      onclick="openChatWindow()"
+    >
+      <svg viewBox="0 0 24 24" width="27" height="27">
+        <path
+          d="M4 4h16v13H9l-5 3V4z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
+    <!-- CHAT WINDOW -->
+    <div class="chat-window" id="chat-window" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-brand">
+          <img src="CJA-Logos-250.png" alt="Carnet Jove" />
+
+          <div>
+            <h3>Assistent Jove</h3>
+            <span class="online-status">
+              <span class="status-dot"></span>
+              En línia
+            </span>
+          </div>
+        </div>
+
+        <button
+          class="chat-close"
+          aria-label="Tancar xat"
+          onclick="closeChatWindow()"
+        >
+          ×
+        </button>
+      </div>
+
+      <div class="chat-messages" id="chat-messages">
+        <div class="bot-message">
+          <div class="message-avatar">CJ</div>
+
+          <div class="message-content">
+            <p>
+              Hola! 👋 Soc el teu assistent de Carnet Jove Andorra. Què
+              necessites? Et puc ajudar a descobrir descomptes, experiències,
+              activitats i oportunitats.
+            </p>
+          </div>
+        </div>
+
+        <div class="suggestions">
+          <button onclick="sendSuggestion('Quins descomptes hi ha?')">
+            Descomptes
+          </button>
+
+          <button onclick="sendSuggestion('Quines experiències puc fer?')">
+            Experiències
+          </button>
+
+          <button onclick="sendSuggestion('Busco feina')">Busco feina</button>
+
+          <button onclick="sendSuggestion('Com puc crear el meu CV?')">
+            Crear el meu CV
+          </button>
+        </div>
+      </div>
+
+      <div class="chat-input-area">
+        <textarea
+          id="chat-input"
+          rows="1"
+          placeholder="Escriu aquí..."
+        ></textarea>
+
+        <button
+          class="chat-send"
+          id="chat-send"
+          aria-label="Enviar"
+          onclick="sendMessage()"
+        >
+          ➤
+        </button>
+      </div>
+
+      <div class="chat-footer-note">Assistent de demostració</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

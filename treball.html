@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carnet Jove Andorra | El teu futur</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo">
+        <img src="CJA-Logos-250.png" alt="Carnet Jove Andorra" />
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Inici</a>
+        <a href="index.html#experiencies">Experiències</a>
+        <a href="treball.html">Talent Jove</a>
+        <a href="estudis.html">Estudis</a>
+      </nav>
+
+      <button class="header-chat" onclick="openChatWindow()">
+        Parla amb nosaltres
+      </button>
+    </header>
+    <section class="talent-section" id="talent">
+      <div class="talent-intro">
+        <p class="eyebrow">EL TEU FUTUR COMENÇA AQUÍ</p>
+
+        <h2>Talent <span>Jove.</span></h2>
+
+        <p>
+          Un espai per connectar joves amb empreses, descobrir oportunitats
+          laborals i començar a construir el teu futur.
+        </p>
+      </div>
+
+      <div class="talent-grid">
+        <!-- YOUTH -->
+        <article class="talent-card youth-card">
+          <div class="talent-icon">↗</div>
+
+          <p class="card-label">PER A JOVES</p>
+
+          <h3>Busco feina</h3>
+
+          <p>
+            Descobreix ofertes, crea el teu currículum i troba oportunitats que
+            encaixin amb tu.
+          </p>
+
+          <ul>
+            <li>Descobreix ofertes de feina</li>
+            <li>Prepara el teu primer CV</li>
+            <li>Troba oportunitats segons els teus interessos</li>
+          </ul>
+
+          <button class="button button-yellow" onclick="openYouthArea()">
+            Explora les oportunitats
+          </button>
+        </article>
+
+        <!-- COMPANIES -->
+        <article class="talent-card company-card">
+          <div class="talent-icon">+</div>
+
+          <p class="card-label">PER A EMPRESES</p>
+
+          <h3>Busco talent</h3>
+
+          <p>
+            Publica ofertes de feina i connecta amb joves que volen començar la
+            seva trajectòria professional.
+          </p>
+
+          <ul>
+            <li>Publica ofertes laborals</li>
+            <li>Explica què busques</li>
+            <li>Connecta amb talent jove</li>
+          </ul>
+
+          <button class="button button-outline" onclick="openCompanyArea()">
+            Publica una oferta
+          </button>
+        </article>
+      </div>
+
+      <!-- YOUTH AREA -->
+      <div class="talent-form-area" id="youth-area">
+        <div class="form-heading">
+          <p class="eyebrow">EL TEU PERFIL</p>
+          <h3>Comença a buscar oportunitats</h3>
+          <p>
+            Pots preparar el teu CV i explorar ofertes. Les teves dades no es
+            publiquen de manera oberta.
+          </p>
+        </div>
+
+        <form id="youth-form" class="form-card">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="youth-name">Nom</label>
+              <input type="text" id="youth-name" placeholder="El teu nom" />
+            </div>
+
+            <div class="form-group">
+              <label for="youth-email">Correu electrònic</label>
+              <input
+                type="email"
+                id="youth-email"
+                placeholder="correu@example.com"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="youth-interests">Què t'interessa?</label>
+            <input
+              type="text"
+              id="youth-interests"
+              placeholder="Ex. Esport, tecnologia, comerç..."
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="youth-availability">Disponibilitat</label>
+            <select id="youth-availability">
+              <option value="">Selecciona</option>
+              <option>Caps de setmana</option>
+              <option>Vacances</option>
+              <option>Mitja jornada</option>
+              <option>Jornada completa</option>
+              <option>Flexible</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="youth-cv">Adjunta el teu CV (PDF)</label>
+
+            <div class="upload-box">
+              <input type="file" id="youth-cv" accept=".pdf" />
+
+              <p>Selecciona el teu currículum en format PDF.</p>
+            </div>
+          </div>
+
+          <button type="submit" class="button button-yellow">
+            Preparar perfil
+          </button>
+
+          <p class="form-note">
+            Demo: les dades i els documents no s'envien a cap servidor.
+          </p>
+        </form>
+
+        <div class="demo-jobs">
+          <h3>Exemples d'oportunitats</h3>
+
+          <div class="job-list">
+            <article class="job-card">
+              <span class="job-tag">EXEMPLE</span>
+              <h4>Auxiliar de comerç</h4>
+              <p>Comerç · Andorra</p>
+              <span class="job-meta">Temporal · Consultar condicions</span>
+            </article>
+
+            <article class="job-card">
+              <span class="job-tag">EXEMPLE</span>
+              <h4>Suport en esdeveniments</h4>
+              <p>Esdeveniments · Andorra</p>
+              <span class="job-meta"
+                >Caps de setmana · Consultar condicions</span
+              >
+            </article>
+
+            <article class="job-card">
+              <span class="job-tag">EXEMPLE</span>
+              <h4>Pràctiques de comunicació</h4>
+              <p>Comunicació · Andorra</p>
+              <span class="job-meta">Pràctiques · Consultar condicions</span>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPANY AREA -->
+      <div class="talent-form-area" id="company-area">
+        <div class="form-heading">
+          <p class="eyebrow">ZONA D'EMPRESA</p>
+          <h3>Publica una oferta de feina</h3>
+          <p>
+            Presenta la teva empresa i explica quina oportunitat ofereixes als
+            joves.
+          </p>
+        </div>
+
+        <form id="company-form" class="form-card">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="company-name">Nom de l'empresa</label>
+              <input
+                type="text"
+                id="company-name"
+                placeholder="Empresa"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="company-email">Correu de contacte</label>
+              <input
+                type="email"
+                id="company-email"
+                placeholder="empresa@example.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="job-title">Títol de l'oferta</label>
+            <input
+              type="text"
+              id="job-title"
+              placeholder="Ex. Auxiliar de botiga"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="job-location">Ubicació</label>
+            <input
+              type="text"
+              id="job-location"
+              placeholder="Ex. Andorra la Vella"
+              required
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="job-type">Tipus de feina</label>
+              <select id="job-type" required>
+                <option value="">Selecciona</option>
+                <option>Temporal</option>
+                <option>Indefinida</option>
+                <option>Pràctiques</option>
+                <option>Caps de setmana</option>
+                <option>Estiu</option>
+                <option>Mitja jornada</option>
+                <option>Jornada completa</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="job-age">Edat mínima legal requerida</label>
+              <input
+                type="text"
+                id="job-age"
+                placeholder="Indica l'edat legal aplicable"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="job-description">Descripció de la feina</label>
+            <textarea
+              id="job-description"
+              rows="5"
+              placeholder="Explica les tasques, requisits, horaris i condicions..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="job-deadline">Data límit de candidatura</label>
+            <input type="date" id="job-deadline" />
+          </div>
+
+          <button type="submit" class="button button-yellow">
+            Enviar oferta per revisió
+          </button>
+
+          <p class="form-note">
+            Demo: les ofertes no es publiquen realment. Una plataforma real
+            hauria de verificar les empreses i revisar les ofertes abans de
+            publicar-les.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <button
+      class="chat-launcher"
+      id="chat-launcher"
+      aria-label="Obrir xat"
+      onclick="openChatWindow()"
+    >
+      <svg viewBox="0 0 24 24" width="27" height="27">
+        <path
+          d="M4 4h16v13H9l-5 3V4z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
+    <!-- CHAT WINDOW -->
+    <div class="chat-window" id="chat-window" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-brand">
+          <img src="CJA-Logos-250.png" alt="Carnet Jove" />
+
+          <div>
+            <h3>Assistent Jove</h3>
+            <span class="online-status">
+              <span class="status-dot"></span>
+              En línia
+            </span>
+          </div>
+        </div>
+
+        <button
+          class="chat-close"
+          aria-label="Tancar xat"
+          onclick="closeChatWindow()"
+        >
+          ×
+        </button>
+      </div>
+
+      <div class="chat-messages" id="chat-messages">
+        <div class="bot-message">
+          <div class="message-avatar">CJ</div>
+
+          <div class="message-content">
+            <p>
+              Hola! 👋 Soc el teu assistent de Carnet Jove Andorra. Què
+              necessites? Et puc ajudar a descobrir descomptes, experiències,
+              activitats i oportunitats.
+            </p>
+          </div>
+        </div>
+
+        <div class="suggestions">
+          <button onclick="sendSuggestion('Quins descomptes hi ha?')">
+            Descomptes
+          </button>
+
+          <button onclick="sendSuggestion('Quines experiències puc fer?')">
+            Experiències
+          </button>
+
+          <button onclick="sendSuggestion('Busco feina')">Busco feina</button>
+
+          <button onclick="sendSuggestion('Com puc crear el meu CV?')">
+            Crear el meu CV
+          </button>
+        </div>
+      </div>
+
+      <div class="chat-input-area">
+        <textarea
+          id="chat-input"
+          rows="1"
+          placeholder="Escriu aquí..."
+        ></textarea>
+
+        <button
+          class="chat-send"
+          id="chat-send"
+          aria-label="Enviar"
+          onclick="sendMessage()"
+        >
+          ➤
+        </button>
+      </div>
+
+      <div class="chat-footer-note">Assistent de demostració</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
