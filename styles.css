@@ -1749,3 +1749,161 @@ body .studies-grid .study-options a:hover {
 .image-friends {
   background-image: url('./Tandem/-Ki24iKn21aKwSPFqEiDpQKBhuzV5cQ4CJGgb9aFoUyO-p8oHWwTgsDOd2RnNSQaLg7AwXX_wpfX0uy_FcQxUW2COYJ3SYWQCne55ZRL1Z8Mr779dlO52rF3K4hDOTQCXYhB_oCHQ3Kfp19q66VontjUWMsH9k7P3WY9GOM2Xr38sgrREduvs4r80ffYq7WR.jpg');
 }
+
+/* =====================================
+   PALETA CARNET JOVE ANDORRA
+   ===================================== */
+
+:root {
+  --black: #050505;
+  --yellow: #f3c40d;
+  --pink: #eb0578;
+  --white: #ffffff;
+}
+
+/* Botones principales */
+button,
+.btn,
+.cta-button {
+  background-color: var(--yellow);
+  border-color: var(--yellow);
+  color: var(--black);
+}
+
+/* Enlaces y detalles rosas */
+a:hover,
+.nav a:hover {
+  color: var(--pink);
+}
+
+/* Efectos de tarjetas */
+.experience-card:hover,
+.discount-card:hover,
+.study-card:hover {
+  border-color: var(--pink);
+}
+
+/* Iconos y elementos destacados */
+.discount-icon,
+.study-icon {
+  background-color: var(--yellow);
+  color: var(--black);
+}
+
+/* Bordes y detalles interactivos */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--pink);
+  outline-color: var(--pink);
+}
+
+/* Selección de texto */
+::selection {
+  background: var(--pink);
+  color: var(--white);
+}
+
+/* =====================================
+   MÁS ROSA - CARNET JOVE ANDORRA
+   ===================================== */
+
+/* Navegación */
+.nav a:hover,
+.nav a:focus {
+  color: #eb0578 !important;
+}
+
+/* Botones */
+button:hover,
+.btn:hover,
+.cta-button:hover {
+  background: #eb0578 !important;
+  border-color: #eb0578 !important;
+  color: #ffffff !important;
+}
+
+/* Tarjetas */
+.experience-card:hover,
+.discount-card:hover,
+.study-card:hover,
+.form-card:hover {
+  border-color: #eb0578 !important;
+}
+
+/* Títulos y textos destacados */
+.eyebrow,
+.discount-category,
+.study-number {
+  color: #eb0578 !important;
+}
+
+/* Iconos */
+.discount-icon,
+.study-icon {
+  background: #eb0578 !important;
+  color: #ffffff !important;
+}
+
+/* Enlaces */
+a:hover {
+  color: #eb0578;
+}
+
+/* Formularios */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #eb0578 !important;
+  box-shadow: 0 0 0 2px rgba(235, 5, 120, 0.18);
+}
+
+/* Chat */
+.chat-launcher:hover {
+  background: #eb0578 !important;
+  border-color: #eb0578 !important;
+}
+
+/* Detalles decorativos */
+.study-card[open] {
+  border-color: #eb0578 !important;
+}
+
+::selection {
+  background: #eb0578;
+  color: #ffffff;
+}
+.discount-category {
+  color: #eb0578 !important;
+}
+.experience-image span {
+  color: #f91c72;
+}
+
+/* CATEGORÍAS DE EXPERIÈNCIES */
+.experience-image {
+  position: relative;
+}
+
+.experience-image span {
+  position: absolute;
+  top: 8px;
+  right: 18px;
+  left: auto;
+  bottom: auto;
+  z-index: 5;
+
+  margin-left: 20px;
+  background: transparent;
+  color: #f3c40d;
+
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+
+  padding-bottom: 7px;
+  border-bottom: 2px solid #f3c40d;
+
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+}
