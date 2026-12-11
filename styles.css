@@ -1730,3 +1730,22 @@ body .studies-grid .study-options a:hover {
     min-height: 250px;
   }
 }
+
+.experience-image {
+  min-height: 220px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.image-mountain {
+  background-image: url('./Tandem/u-uqAglupc5WZNHIUgvXehXVI8Eop-5zX7JbOiJEY_wEOk_MY13Qyq1LjXU8hu-NxEDLhgq4W2c3bo_O6n4WOOIo3KVvW3LM2S9jvVzUow8jdhW90iv76Wr7EH40mMArzBFACd4IAxGdz5qupRFogm_dQ58Z2WzmVK2JmnkYALg-EeVNeSst-3lJl2K8haWZ.jpg');
+}
+
+.image-culture {
+  background-image: url('./Tandem/OB2imuyho7SM3lUDJOaqoqD0FIZgT6ky334TW-IH1bFP-zHGDO5LHGJtqxbG5eS-YUAklren265ZfEL6ddKoHJOksMN6fsaXnbHXyKNA4jdq2ZZd0ozAaHK22Hgglj_bTIDYVQ_4o5JKPDHI078A5CDSSG_AtfGVaxaKOOcvb4E.jpg');
+}
+
+.image-friends {
+  background-image: url('./Tandem/-Ki24iKn21aKwSPFqEiDpQKBhuzV5cQ4CJGgb9aFoUyO-p8oHWwTgsDOd2RnNSQaLg7AwXX_wpfX0uy_FcQxUW2COYJ3SYWQCne55ZRL1Z8Mr779dlO52rF3K4hDOTQCXYhB_oCHQ3Kfp19q66VontjUWMsH9k7P3WY9GOM2Xr38sgrREduvs4r80ffYq7WR.jpg');
+}
