@@ -128,63 +128,64 @@ function removeTyping() {
 ========================= */
 
 function getBotResponse(message) {
-  const text = message.toLowerCase();
+  const text = message
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .trim();
 
-  if (
-    text.includes('feina') ||
-    text.includes('treball') ||
-    text.includes('oferta') ||
-    text.includes('ocupació')
-  ) {
-    return "A Talent Jove pots descobrir oportunitats laborals, consultar exemples d'ofertes i preparar el teu perfil. També pots anar a la secció Talent Jove de la web per explorar les opcions. Aquesta és una demostració i les ofertes mostrades no són reals.";
+  // SALUDACIONS
+  if (/(^|\s)(hola|bon dia|bona tarda|bona nit|bones)(\s|$)/.test(text)) {
+    return "Hola! 👋 Benvingut/da a Carnet Jove Andorra! Què t'agradaria descobrir avui? Puc ajudar-te amb experiències, descomptes, estudis i oportunitats!";
   }
 
-  if (
-    text.includes('cv') ||
-    text.includes('currículum') ||
-    text.includes('curriculum')
-  ) {
-    return 'Et puc ajudar a preparar el teu primer CV! Pots incloure els teus estudis, idiomes, habilitats, projectes, activitats, voluntariat i experiències. No cal haver treballat abans per començar a preparar un currículum.';
+  // FEINA I TREBALL
+  if (/feina|treball|ocupacio|oferta laboral|buscar feina/.test(text)) {
+    return "Busques feina? 💼 Doncs ets al lloc adequat! A l'apartat Talent Jove pots explorar oportunitats i preparar el teu perfil. Tingues en compte que les ofertes d'aquesta web són exemples de demostració.";
   }
 
-  if (
-    text.includes('descompte') ||
-    text.includes('descomptes') ||
-    text.includes('avantatge')
-  ) {
-    return "El Carnet Jove ofereix avantatges i descomptes en diferents àmbits. En aquesta demo encara no tenim connectat el catàleg real, però podríem incorporar una secció amb categories, filtres i targetes d'avantatges.";
+  // CURRICULUM
+  if (/cv|curriculum/.test(text)) {
+    return 'Vols preparar el teu primer CV? 📝 Cap problema! Pots començar afegint-hi els teus estudis, idiomes, habilitats, projectes i experiències. No cal haver treballat abans per tenir un bon currículum!';
   }
 
-  if (
-    text.includes('experiència') ||
-    text.includes('experiencies') ||
-    text.includes('activitat') ||
-    text.includes('plan')
-  ) {
-    return "Podem crear una secció amb experiències d'esport, cultura, natura, música, viatges i oci. Les activitats reals es podrien mostrar amb imatges, informació, dates i enllaços.";
+  // DESCOMPTES
+  if (/descompte|avantatge|estalviar|promocio/.test(text)) {
+    return "T'agrada estalviar? 😉 A la secció de descomptes pots descobrir diferents categories d'avantatges. El catàleg real encara no està disponible perquè aquesta web es troba en fase de prova.";
   }
 
-  if (text.includes('empresa') || text.includes('publicar')) {
-    return 'Si ets una empresa, pots anar a Talent Jove i seleccionar «Busco talent». Allà trobaràs un formulari de demostració per preparar una oferta laboral.';
+  // EXPERIÈNCIES I ACTIVITATS
+  if (/experiencia|activitat|plans|aventura|cultura|oci/.test(text)) {
+    return "Tens ganes de fer alguna cosa diferent? 🌍 Descobreix propostes relacionades amb l'aventura, la cultura i l'oci! Fes una ullada a la secció Experiències.";
   }
 
-  if (
-    text.includes('estudi') ||
-    text.includes('formació') ||
-    text.includes('curs')
-  ) {
-    return 'Podem incorporar una secció amb formacions, cursos, recursos per estudiar i oportunitats per desenvolupar noves habilitats. Aquesta funcionalitat encara és una proposta de la demo.';
+  // EMPRESES I TALENT
+  if (/empresa|publicar|busco talent|contractar/.test(text)) {
+    return 'Tens una empresa i busques joves amb talent? 🚀 Ves a Talent Jove i selecciona «Busco talent». Hi trobaràs un formulari de demostració per preparar una oferta laboral.';
   }
 
-  if (
-    text.includes('hola') ||
-    text.includes('bon dia') ||
-    text.includes('bones')
-  ) {
-    return 'Hola! 👋 Benvingut/da a Carnet Jove Andorra. Puc ajudar-te a descobrir experiències, descomptes, recursos i oportunitats laborals. Què estàs buscant?';
+  // ESTUDIS I FORMACIÓ
+  if (/estudi|formacio|curs|universitat|beca|mobilitat/.test(text)) {
+    return "Estàs pensant en el teu futur acadèmic? 🎓 A l'apartat Estudis pots explorar informació sobre formació, beques, mobilitat i altres recursos per a joves.";
   }
 
-  return 'Gràcies per la pregunta! 😊 Aquest assistent és una demo amb respostes de prova. En la versió final es podria connectar amb informació real del Carnet Jove Andorra perquè et donés respostes personalitzades.';
+  // CONTACTE
+  if (/contacte|contactar|ajuda|telefon|correu/.test(text)) {
+    return "És clar! 😊 Si necessites ajuda personalitzada, pots posar-te en contacte amb l'equip de Carnet Jove Andorra a través dels seus canals oficials.";
+  }
+
+  // AGRAÏMENTS
+  if (/gracies|merci|moltes gracies/.test(text)) {
+    return "De res! 😄 Per això estic aquí. Si tens qualsevol altre dubte, pregunta'm!";
+  }
+
+  // ACOMIADAMENT
+  if (/adeu|fins aviat|fins despres/.test(text)) {
+    return "Fins aviat! 👋 Esperem que gaudeixis de tot el que t'ofereix Carnet Jove Andorra!";
+  }
+
+  // RESPOSTA PER A CONSULTES NO PREVISTES
+  return "Ostres! 😅 Aquesta informació encara se m'escapa. Actualment, el nostre assistent virtual es troba en fase de prova i encara no té preparada aquesta resposta. Et recomano contactar amb l'equip de Carnet Jove Andorra a través dels seus canals oficials perquè et puguin ajudar. Gràcies per la comprensió!";
 }
 
 /* =========================
@@ -466,3 +467,31 @@ if (companyForm) {
     );
   });
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+  const welcomeMessage =
+    'Hola! 👋 Soc el teu assistent de Carnet Jove Andorra. Què necessites? Et puc ajudar a descobrir descomptes, experiències, activitats i oportunitats.';
+
+  const suggestions = document.querySelector('#chat-messages .suggestions');
+
+  if (suggestions) {
+    const welcome = document.createElement('div');
+    welcome.className = 'bot-message';
+
+    const avatar = document.createElement('div');
+    avatar.className = 'message-avatar';
+    avatar.textContent = 'CJ';
+
+    const content = document.createElement('div');
+    content.className = 'message-content';
+
+    const paragraph = document.createElement('p');
+    paragraph.textContent = welcomeMessage;
+
+    content.appendChild(paragraph);
+    welcome.appendChild(avatar);
+    welcome.appendChild(content);
+
+    suggestions.before(welcome);
+  }
+});
