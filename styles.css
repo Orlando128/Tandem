@@ -2050,3 +2050,13 @@ select:focus {
   margin: 0 !important;
   width: 100% !important;
 }
+.logo {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.logo::before,
+.logo::after {
+  display: none !important;
+}
