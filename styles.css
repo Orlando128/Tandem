@@ -1907,3 +1907,146 @@ select:focus {
 
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
 }
+
+/* =====================================
+   CHAT - MEJORA DE LEGIBILIDAD
+   ===================================== */
+
+.chat-messages {
+  align-items: stretch;
+}
+
+.bot-message {
+  width: 100%;
+  max-width: 100%;
+  align-items: flex-start;
+}
+
+.message-content {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  border-radius: 5px 16px 16px 16px;
+}
+
+.message-content p {
+  color: #e8e8e8;
+  font-size: 14px;
+  line-height: 1.75;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.user-message {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.suggestions {
+  align-self: flex-start;
+}
+
+.suggestions button {
+  border-color: #eb0578;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.suggestions button:hover {
+  background: #eb0578;
+  color: #ffffff;
+}
+/* ALINEACIÓN DEL TEXTO DEL ASISTENTE */
+#chat-messages .bot-message {
+  width: 100% !important;
+  max-width: 100% !important;
+  justify-content: flex-start !important;
+}
+
+#chat-messages .message-content {
+  flex: 1 !important;
+  text-align: left !important;
+}
+
+#chat-messages .message-content p {
+  width: 100% !important;
+  text-align: left !important;
+  margin: 0 !important;
+  line-height: 1.7 !important;
+}
+
+/* CORREGIR ALINEACIÓN DEL CHAT */
+#chat-messages {
+  text-align: left !important;
+}
+
+#chat-messages .bot-message {
+  display: flex !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+#chat-messages .message-content {
+  flex: 1 !important;
+  text-align: left !important;
+}
+
+#chat-messages .message-content p {
+  text-align: left !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+/* ===== CORRECCIÓN DEFINITIVA DEL TEXTO DEL CHAT ===== */
+
+#chat-window #chat-messages {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+}
+
+#chat-window #chat-messages .bot-message {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+#chat-window #chat-messages .message-content {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  text-align: left !important;
+}
+
+#chat-window #chat-messages .message-content p {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  text-align: left !important;
+  text-align-last: left !important;
+  line-height: 1.7 !important;
+  overflow-wrap: anywhere !important;
+}
+
+#chat-window #chat-messages .suggestions {
+  align-self: flex-start !important;
+}
+/* MENSAJE INICIAL DEL ASISTENTE */
+#chat-messages .welcome-message {
+  text-align: left !important;
+}
+
+#chat-messages .welcome-message .message-content {
+  text-align: left !important;
+}
+
+#chat-messages .welcome-message .message-content p {
+  text-align: left !important;
+  text-align-last: left !important;
+  margin: 0 !important;
+  width: 100% !important;
+}
